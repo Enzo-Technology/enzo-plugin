@@ -5,7 +5,7 @@ description: Use when someone asks where an account stands, who is involved, wha
 
 # Account brief
 
-Enzo's reads are judgements it made overnight from the CRM, email, meetings, Slack and notes. Report them as Enzo's read, with the date it was made, and keep your own inferences separate.
+Enzo's reads are judgments it made overnight from the CRM, email, meetings, Slack and notes. Report them as Enzo's read, with the date it was made, and keep your own inferences separate.
 
 ## Steps
 
