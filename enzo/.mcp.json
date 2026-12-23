@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "enzo": {
+      "type": "http",
+      "url": "https://app.getenzo.io/mcp"
+    }
+  }
+}

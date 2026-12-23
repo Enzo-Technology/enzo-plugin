@@ -1,0 +1,15 @@
+{
+  "name": "enzo-plugin",
+  "description": "The official Enzo plugin.",
+  "owner": {
+    "name": "Enzo Technology, Inc.",
+    "email": "support@getenzo.io"
+  },
+  "plugins": [
+    {
+      "name": "enzo",
+      "source": "./enzo",
+      "description": "Work your book of accounts with Enzo."
+    }
+  ]
+}

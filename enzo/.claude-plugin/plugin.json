@@ -1,0 +1,21 @@
+{
+  "name": "enzo",
+  "displayName": "Enzo",
+  "version": "1.0.0",
+  "description": "Work your book of accounts with Enzo: account briefs, a morning plan, meeting prep, pipeline and renewal reviews, and corrections when Enzo has something wrong.",
+  "author": {
+    "name": "Enzo Technology, Inc.",
+    "email": "support@getenzo.io",
+    "url": "https://getenzo.io"
+  },
+  "homepage": "https://getenzo.io",
+  "privacyPolicyUrl": "https://getenzo.io/privacy",
+  "license": "MIT",
+  "keywords": [
+    "sales",
+    "accounts",
+    "pipeline",
+    "renewals",
+    "meeting prep"
+  ]
+}
