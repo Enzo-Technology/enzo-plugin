@@ -39,6 +39,21 @@ It contains no scripts or hooks, and nothing runs on your computer.
 
 You can disconnect at any time in Claude's connector settings.
 
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| "No MCP server was found at the provided URL" | You added Enzo by hand and the address is incomplete. Remove it and add `https://app.getenzo.io/mcp`, with `/mcp` at the end. |
+| You can't sign in | Use the work Google or Microsoft account that your Enzo login uses. If it still fails, ask your Enzo admin whether you have been added. |
+| "Approval already used" | If you already approved it, check whether Enzo is connected. If not, start the connection again from Claude and approve it once. |
+| Claude can't edit company knowledge or merge accounts | Only Enzo workspace admins can do this. Ask one of yours. |
+| Claude can't find an account | You see only what your Enzo login can see. Check that the account opens for you in Enzo. |
+| Claude says it has made too many requests | Wait a few seconds and ask again. |
+| Claude doesn't know about a new Enzo feature | Disconnect Enzo in Claude's connector settings and connect it again. |
+
+Still stuck? Email support@getenzo.io with your company name and what you saw.
+Please don't send passwords or customer emails.
+
 ## Help
 
 - Support: [getenzo.io/support](https://getenzo.io/support) or support@getenzo.io
